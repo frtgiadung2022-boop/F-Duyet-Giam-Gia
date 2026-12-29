@@ -1,0 +1,6 @@
+V6.0 – cập nhật Apps Script và GitHub. Sao lưu Sheet và code trước khi triển khai.
+1. Thay Code.gs, BridgeRpc.gs, Index.html trong project hiện tại; giữ Script Properties và manifest hiện tại nếu đã cấu hình riêng. Deploy phiên bản mới, giữ URL cũ.
+2. Upload nội dung GitHub-Vercel vào repo hiện tại, chờ Vercel Ready.
+3. Admin > Cấp quyền PM > tích Danh mục áp dụng CTKM > Lưu. PM đăng nhập lại. PM chỉ thay danh sách thuộc ngành được cấp quyền. Upload thay thế danh sách cùng trạng thái trong phạm vi ngành; file Excel hàng đầu tiêu đề, A SKU (text), B tên, C ngành, D nhóm, E giá KM nguyên đồng (tùy chọn). Danh sách không áp dụng ưu tiên. Chưa upload thì SKU không đủ điều kiện.
+4. CTKM 01/01–28/02/2027; tạo yêu cầu ngoài thời gian này bị chặn. Kiểm thử trên bản sao trước khi chạy thật. Dữ liệu cũ giữ nguyên. SO từ chối được gửi lại; SO đang xử lý/đã duyệt không được gửi trùng.
+5. Chưa triển khai hàng đợi email, kiểm tra SĐT/CTKM cộng gộp tự động, biểu đồ mới hoặc đối soát hóa đơn. Không có kiểm thử thiết bị hay Apps Script live.
