@@ -1,0 +1,1 @@
+V6.5: cập nhật Code.gs, Index.html, BridgeRpc.gs, deploy phiên bản mới trên deployment cũ; upload GitHub-Vercel. Không chạy setup. Báo cáo gồm toàn bộ yêu cầu theo bộ lọc, giá trị duyệt chỉ tính SO hoàn tất. Hai nút tải mẫu Excel trong danh mục áp dụng CTKM. Ảnh minh chứng tùy chọn, tối đa 1 MB. Kiểm thử trên hệ thống trước khi ban hành.
